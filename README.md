@@ -13,7 +13,7 @@
 
 ### About Me
 
-I am a research-oriented **B.Sc. (Engineering)** graduate in **Educational Technology and Engineering** from the **University of Frontier Technology, Bangladesh (UFTB)** (**2nd Merit Position**, **Dean's Award 2022–2026**). My work sits at the intersection of **Artificial Intelligence, Medical Image Analysis, Explainable AI (XAI), Algorithmic Fairness, and Educational Technology**.
+I am a research-oriented **B.Sc. (Engineering)** graduate in **Educational Technology and Engineering** from the **University of Frontier Technology, Bangladesh (UFTB)** (**Dean's Award 2022–2026**). My work sits at the intersection of **Artificial Intelligence, Medical Image Analysis, Explainable AI (XAI), Algorithmic Fairness, and Educational Technology**.
 
 - **Research Focus:** Machine Learning, Deep Learning, Medical Image Analysis (CNNs & Ensemble Models), Explainable AI (SHAP), Algorithmic Fairness & Bias Mitigation, Data Science, and EdTech
 - **Published Researcher & Author:** ACM ICPS Conference Paper (*ICEFronT 2026*) & Co-Author of *Shikshapoddhoti O Projuktigoto Rupantor* (Adarsha Publishers, 2026)
