@@ -31,6 +31,18 @@ I am a research-oriented **B.Sc. (Engineering)** graduate in **Educational Techn
 
 ---
 
+### Open-Source Contributions
+
+| Organization / Repository | Contribution | Pull Request |
+|---|---|---|
+| **NVIDIA (`NVIDIA/cudaq-pulse`)** | Validated `duration_cycles` in `controller.sample_waveform` with parametrized tests | [#577 (Merged)](https://github.com/NVIDIA/cudaq-pulse/pull/577) |
+| **Apache (`apache/magpie`)** | Added fail-closed collaborator trust metadata (`magpie_trust`) and multi-page pagination support for `vetted-op-read` | [#2662 (Merged)](https://github.com/apache/magpie/pull/2662) |
+| **DataRig (`DokaDev/datarig`)** | Clarified ephemeral password prompt messaging for connection tests across `en`/`ko` locales with flow tests | [#818 (Merged)](https://github.com/DokaDev/datarig/pull/818) |
+| **Academic Commercialization Agent** | Improved accessibility live regions, group semantics, and multilingual RTL/language tagging with full test coverage | [#735](https://github.com/shuxiachai/academic-commercialization-agent/pull/735) · [#737 (Merged)](https://github.com/shuxiachai/academic-commercialization-agent/pull/737) |
+| **tcpcat (`NycolazSec/tcpcat`)** | Added complete Bengali (`bn.yaml`) localization (202/202 strings) | [#146 (Merged)](https://github.com/NycolazSec/tcpcat/pull/146) |
+
+---
+
 ### Flagship Projects (Live + Source Code)
 
 | Project | Domain | Key Features & Stack | Links |
